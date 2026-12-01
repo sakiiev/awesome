@@ -21,17 +21,18 @@ awful.keyboard.append_global_keybindings({
     awful.client.focus.byidx(-1)
   end, { description = "focus previous by index", group = "client" }),
 
+  awful.key({ config.modkey }, "Tab", function()
+    awful.client.focus.byidx(1)
+  end, { description = "focus next by index", group = "client" }),
+  awful.key({ config.modkey, "Shift" }, "Tab", function()
+    awful.client.focus.byidx(-1)
+  end, { description = "focus previous by index", group = "client" }),
+
   -- To screens
-  awful.key({ config.modkey, "Mod1" }, "h", function()
-    awful.screen.focus_bydirection("left")
-  end, { description = "focus screen left", group = "client" }),
-  awful.key({ config.modkey, "Mod1" }, "j", function()
-    awful.screen.focus_bydirection("down")
-  end, { description = "focus screen down", group = "client" }),
-  awful.key({ config.modkey, "Mod1" }, "k", function()
-    awful.screen.focus_bydirection("up")
-  end, { description = "focus screen up", group = "client" }),
-  awful.key({ config.modkey, "Mod1" }, "l", function()
-    awful.screen.focus_bydirection("right")
-  end, { description = "focus screen right", group = "client" }),
+  awful.key({ config.modkey }, "period", function()
+    awful.screen.focus_relative(1)
+  end, { description = "focus next screen", group = "client" }),
+  awful.key({ config.modkey }, "comma", function()
+    awful.screen.focus_relative(-1)
+  end, { description = "focus previous screen", group = "client" }),
 })

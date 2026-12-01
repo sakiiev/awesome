@@ -10,7 +10,7 @@ client.connect_signal("request::default_keybindings", function()
       c:raise()
     end, { description = "toggle fullscreen", group = "client" }),
 
-    awful.key({ config.modkey, "Control" }, "q", function(c)
+    awful.key({ config.modkey }, "q", function(c)
       c:kill()
     end, { description = "close", group = "client" }),
 
