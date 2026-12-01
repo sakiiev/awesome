@@ -7,4 +7,5 @@ if not gears.filesystem.file_readable(lock) then
   awful.spawn.with_shell("easyeffects -w")
   awful.spawn.with_shell("ksnip")
   awful.spawn.with_shell("$HOME/.local/bin/tidarr-mount")
+  awful.spawn.with_shell("lxqt-policykit-agent &!")
 end
