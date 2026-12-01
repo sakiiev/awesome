@@ -5,7 +5,8 @@ return {
       class = { "Alacritty", "neovide" }
     },
     properties = {
-      tag = "1"
+      tag = "1",
+      switchtotag = true,
     }
   },
 
@@ -15,7 +16,8 @@ return {
       class = { "waterfox", "firefox" }
     },
     properties = {
-      tag = "2"
+      tag = "2",
+      switchtotag = true,
     }
   },
 
@@ -25,7 +27,8 @@ return {
       class = { "TelegramDesktop", "discord" }
     },
     properties = {
-      tag = "3"
+      tag = "3",
+      switchtotag = true,
     }
   },
 
@@ -35,7 +38,8 @@ return {
       class = { "feishin" }
     },
     properties = {
-      tag = "9"
+      tag = "9",
+      switchtotag = true,
     }
   },
 }
