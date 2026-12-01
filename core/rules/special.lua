@@ -8,4 +8,13 @@ return {
       size_hints_honor = false,
     },
   },
+
+  {
+    rule = { class = "dolphin" },
+    properties = {
+      floating = true,
+      width = 900,
+      height = 620,
+    },
+  },
 }
