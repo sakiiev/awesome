@@ -12,7 +12,7 @@ return {
   {
     id = "to-tag-2",
     rule_any = {
-      class = { "waterforx", "firefox" }
+      class = { "waterfox", "firefox" }
     },
     properties = {
       tag = "2"
