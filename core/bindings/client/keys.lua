@@ -15,7 +15,7 @@ client.connect_signal("request::default_keybindings", function()
     end, { description = "close", group = "client" }),
 
     awful.key({ config.modkey }, "v", function(c)
-      awful.client.floating.toggle(c)
+      c.floating = not c.floating
     end, { description = "toggle floating", group = "client" }),
   })
 end)
