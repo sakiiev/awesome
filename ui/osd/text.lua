@@ -72,5 +72,3 @@ awesome.connect_signal("osd::text", function(icon, text)
   popup.visible = true
   hide_timer:again()
 end)
-
-awesome.emit_signal("osd::text", "󰎈", "pidor - huisos")
