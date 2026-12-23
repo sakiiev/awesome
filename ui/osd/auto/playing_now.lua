@@ -1,7 +1,8 @@
 local last_track
 
 local player_whitelist = {
-  "Feishin"
+  "Feishin",
+  "sonora"
 }
 
 local cmd = {
