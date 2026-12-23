@@ -14,11 +14,7 @@ awful.spawn.with_line_callback(cmd, {
     local player_name, status, artist, title = line:match("^(.-)\t(.-)\t(.-)\t(.*)$")
 
     -- if player isn't in whitelist
-    for _, player in ipairs(player_whitelist) do
-      if player_name ~= player then
-        return
-      end
-    end
+    if not gears.table.hasitem(player_whitelist, player_name) then return end
 
     -- if player is closed
     if not status or title == "" then
